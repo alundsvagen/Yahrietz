@@ -2,915 +2,170 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="description" content="We help synagogue communities grow with low-touch, easy-to-use tech solutions and monthly strategy meetings—so you can focus on what matters most.">
-  <title>Yahrziet — Tools Built for Synagogues</title>
-  <link rel="canonical" href="https://www.yahrziet.com/index.html" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Lora:wght@700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
-  <link rel="icon" href="favicon.ico" type="image/x-icon" />
-  <style>
-    @keyframes gradientShift { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
-    .animate-gradient { background-size: 200% 200%; animation: gradientShift 15s ease infinite; }
-    body { font-family: 'Inter', sans-serif; }
-    @keyframes slide { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
-    .animate-slide { animation: slide 80s linear infinite; }
-    .hero-title { font-family: 'Lora', serif; font-weight: 700; font-size: 70px; line-height: 1.1; margin-bottom: 1rem; }
-    .hero-subtext { font-family: 'Inter', sans-serif; font-size: 18px; line-height: 1.4; margin-bottom: 2rem; }
-    .cta-button { background-color: #ff82c2; color: white; }
-    .section-header { font-family: 'Lora', serif; font-weight: 700; }
-    .section-subtext { font-family: 'Inter', sans-serif; }
-  </style>
-</head>
-<body class="bg-white text-gray-900">
-
-  <header class="flex justify-between items-center px-6 py-4 border-b relative z-50">
-  <a href="index.html" class="text-2xl font-extrabold tracking-tight">Yahrziet</a>
-
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-DVKPRQEPXZ">
-</script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-DVKPRQEPXZ');
-</script>
-    
-    <!-- Hotjar Tracking Code for https://www.yahrziet.com/ -->
-<script>
-    (function(h,o,t,j,a,r){
-        h.hj=h.hj||function(){(h.hj.q=h.hj.q||[]).push(arguments)};
-        h._hjSettings={hjid:6389519,hjsv:6};
-        a=o.getElementsByTagName('head')[0];
-        r=o.createElement('script');r.async=1;
-        r.src=t+h._hjSettings.hjid+j+h._hjSettings.hjsv;
-        a.appendChild(r);
-    })(window,document,'https://static.hotjar.com/c/hotjar-','.js?sv=');
-</script>
-
-  <!-- Hamburger Button -->
-  <button id="menu-toggle" class="md:hidden flex flex-col justify-center items-center w-10 h-10 rounded focus:outline-none">
-    <span class="block w-6 h-0.5 bg-pink-400 mb-1 transition-all"></span>
-    <span class="block w-6 h-0.5 bg-pink-400 mb-1 transition-all"></span>
-    <span class="block w-6 h-0.5 bg-pink-400 transition-all"></span>
-  </button>
-
-  <!-- Desktop nav -->
-  <nav class="space-x-6 hidden md:flex items-center">
-    <a href="getstarted.html" class="text-sm font-medium hover:text-blue-600">Get Started</a>
-    <a href="products.html" class="text-sm font-medium hover:text-blue-600">Products</a>
-    <a href="security.html" class="text-sm font-medium hover:text-blue-600">Security</a>
-    <a href="contact.html" class="text-sm font-medium hover:text-blue-600">Contact</a>
-    <a href="https://www.yahrziet.com/yahrzeits-calculator.html" class="text-sm font-medium hover:text-blue-600">Yahrzeit Calculator</a>
-    <a href="mailto:alexandra@yahrziet.com" class="ml-4 bg-black text-white px-5 py-2 text-sm rounded-full hover:bg-gray-800 transition">Book demo</a>
-  </nav>
-
-  <!-- Overlay background (click to close) -->
-  <div id="menu-overlay" class="fixed inset-0 bg-black bg-opacity-30 hidden z-30"></div>
-
-  <!-- Mobile Slide-out Menu (from RIGHT) -->
-  <nav id="mobile-menu" class="fixed top-0 right-0 h-full w-1/2 bg-white shadow-lg transform translate-x-full transition-transform duration-300 ease-in-out flex flex-col justify-center px-6 space-y-6 md:hidden z-40">
-    <a href="getstarted.html" class="text-sm font-medium hover:text-blue-600 text-left">Get Started</a>
-    <a href="products.html" class="text-sm font-medium hover:text-blue-600 text-left">Products</a>
-    <a href="security.html" class="text-sm font-medium hover:text-blue-600 text-left">Security</a>
-    <a href="contact.html" class="text-sm font-medium hover:text-blue-600 text-left">Contact</a>
-    <a href="https://www.yahrziet.com/yahrzeits-calculator.html" class="text-sm font-medium hover:text-blue-600 text-left">Yahrzeit Calculator</a>
-    <a href="mailto:alexandra@yahrziet.com" class="bg-black text-white px-5 py-2 text-sm rounded-full hover:bg-gray-800 transition w-fit">Book demo</a>
-  </nav>
-</header>
-
-<script>
-  const toggleButton = document.getElementById('menu-toggle');
-  const mobileMenu = document.getElementById('mobile-menu');
-  const overlay = document.getElementById('menu-overlay');
-
-  function openMenu() {
-    mobileMenu.classList.remove('translate-x-full');
-    overlay.classList.remove('hidden');
-  }
-
-  function closeMenu() {
-    mobileMenu.classList.add('translate-x-full');
-    overlay.classList.add('hidden');
-  }
-
-  toggleButton.addEventListener('click', openMenu);
-  overlay.addEventListener('click', closeMenu);
-</script>
-
-  <!-- ✅ CTA SECTION (hero) -->
-<section class="bg-[#f1f0eb] py-20 px-6">
-  <div class="max-w-3xl mx-auto text-center">
-    <h1 class="hero-title">Admin That Works Like a Mensch</h1>
-    <p class="hero-subtext text-gray-700">Helping synagogues save time and stay organized—without the stress. A Synagogue Management Software but with a big personal touch. Let's share knowledge.</p>
-    <a href="https://forms.fillout.com/t/2urxCrfmqfus"
-      class="cta-button px-8 py-3 text-lg rounded-full transition hover:opacity-90"
-      target="_blank" 
-      rel="noopener noreferrer"
-    >
-    Book a Meeting
-    </a>
-  </div>
-</section>
-
-  <!-- Animated Counters Section -->
-<!-- 📊 Animated Counters Block -->
-<div style="
-  display: flex;
-  flex-direction: row;
-  gap: 20px;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: flex-start;
-  margin: 40px 0;
-  font-family: 'Inter', sans-serif;
-">
-  <div style="width: 200px; height: 200px; display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: 37.5px; font-weight: bold; color: #FF82C2;">
-    <div id="count1">58</div>
-    <div style="font-weight: 300; font-size: 16px; margin-top: 10px; text-align: center; color: #444;">Hours Saved</div>
-  </div>
-  <div style="width: 200px; height: 200px; display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: 37.5px; font-weight: bold; color: #FF82C2;">
-    <div id="count2">8%</div>
-    <div style="font-weight: 300; font-size: 16px; margin-top: 10px; text-align: center; color: #444;">Increased Registrations</div>
-  </div>
-  <div style="width: 200px; height: 200px; display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: 37.5px; font-weight: bold; color: #FF82C2;">
-    <div id="count3">43%</div>
-    <div style="font-weight: 300; font-size: 16px; margin-top: 10px; text-align: center; color: #444;">Members Who Paid</div>
-  </div>
-</div>
-
-<script>
-  function animateCount(id, start, end, duration, isPercent = false) {
-    const el = document.getElementById(id);
-    const range = end - start;
-    const increment = range / (duration / 50);
-    let current = start;
-
-    const step = () => {
-      current += increment;
-      if ((increment > 0 && current >= end) || (increment < 0 && current <= end)) {
-        el.textContent = isPercent ? end.toFixed(0) + '%' : Math.round(end);
-      } else {
-        el.textContent = isPercent ? current.toFixed(0) + '%' : Math.round(current);
-        requestAnimationFrame(step);
-      }
-    };
-
-    requestAnimationFrame(step);
-  }
-
-  animateCount("count1", 58, 790, 120000);
-  animateCount("count2", 8, 37, 120000, true);
-  animateCount("count3", 43, 99, 120000, true);
-</script>
-
-  <!-- ✨ Community Experience Section Start -->
-<section class="py-24 px-6 bg-white text-gray-900">
-  <style>
-    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:wght@400;600&display=swap');
-
-    .synagogue-section {
-      display: flex;
-      flex-direction: column-reverse;
-      gap: 80px;
-      align-items: center;
-      justify-content: center;
-    }
-
-    @media (min-width: 1024px) {
-      .synagogue-section {
-        flex-direction: row;
-        gap: 120px;
-      }
-    }
-
-    .synagogue-card {
-      width: 280px;
-      height: 400px;
-      border-radius: 20px;
-      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
-      background-color: #fff;
-      position: relative;
-      animation: float 10s ease-in-out infinite;
-      overflow: hidden;
-    }
-
-    .synagogue-card img {
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      width: 240px;
-      height: auto;
-      transform: translate(-50%, -50%);
-      pointer-events: none;
-    }
-
-    .synagogue-text {
-      max-width: 500px;
-      text-align: left;
-      font-family: 'Inter', sans-serif;
-    }
-
-    .synagogue-header {
-      font-size: 36px;
-      font-weight: 500;
-      margin-bottom: 10.4px;
-      line-height: 1.2;
-    }
-
-    .synagogue-header .lora-highlight {
-      font-family: 'Lora', serif;
-      color: #db2777;
-    }
-
-    .synagogue-line {
-      font-size: 22px;
-      font-weight: 400;
-      margin-bottom: 10px;
-    }
-
-    .cta-button {
-      margin-top: 20px;
-      display: inline-block;
-      background-color: #ff82c2;
-      color: white;
-      font-weight: 500;
-      padding: 12px 24px;
-      border-radius: 8px;
-      text-decoration: none;
-      font-size: 16px;
-      cursor: pointer;
-    }
-
-    @keyframes float {
-      0% { transform: translateY(0); }
-      50% { transform: translateY(-20px); }
-      100% { transform: translateY(0); }
-    }
-
-    @media (max-width: 768px) {
-      .synagogue-text {
-        text-align: center;
-      }
-    }
-
-    /* MODAL STYLES */
-    .modal-overlay {
-      display: none;
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100vw;
-      height: 100vh;
-      background-color: rgba(0, 0, 0, 0.6);
-      justify-content: center;
-      align-items: center;
-      z-index: 1000;
-    }
-
-    .modal-content {
-      background: #fff;
-      border-radius: 12px;
-      max-width: 800px;
-      width: 90%;
-      max-height: 90%;
-      overflow: auto;
-      padding: 20px;
-      position: relative;
-    }
-
-    .modal-close {
-      position: absolute;
-      top: 10px;
-      right: 16px;
-      font-size: 28px;
-      font-weight: bold;
-      color: #444;
-      cursor: pointer;
-    }
-
-    .modal-close:hover {
-      color: #000;
-    }
-  </style>
-
-  <div class="synagogue-section">
-    <!-- Text Content -->
-    <div class="synagogue-text">
-      <p class="synagogue-line">oy vey! Not another Synagogue Management Software.</p>
-      <p class="synagogue-header">
-      We are a little <span class="lora-highlight">different.</span> Our goal isn't software. 
-        It's to grow your community.
-      </p>
-      <a href="https://forms.fillout.com/t/2urxCrfmqfus"
-      class="cta-button px-8 py-3 text-lg rounded-full transition hover:opacity-90"
-      target="_blank" 
-      rel="noopener noreferrer"
-    >
-    Book a Meeting
-    </a>
-  </div>
-    
-    <!-- Floating Card -->
-    <div class="synagogue-card">
-      <img src="thank-you.svg" alt="Yahrzeits Icon" />
-    </div>
-  </div>
-<!-- ✨ Community Experience Section End -->
-
-<!-- ✨ Community Experience Section Start -->
-<section class="py-24 px-6 bg-white text-gray-900">
-  <style>
-    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:wght@400;600&display=swap');
-
-    .synagogue-section {
-      display: flex;
-      flex-direction: column;
-      gap: 80px;
-      align-items: center;
-      justify-content: center;
-    }
-
-    @media (min-width: 1024px) {
-      .synagogue-section {
-        flex-direction: row;
-        gap: 120px;
-      }
-    }
-
-    .synagogue-card {
-      width: 280px;
-      height: 400px;
-      border-radius: 20px;
-      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
-      background-color: #fff;
-      position: relative;
-      animation: float 10s ease-in-out infinite;
-      overflow: hidden;
-    }
-
-    .synagogue-card img {
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      width: 240px;
-      height: auto;
-      transform: translate(-50%, -50%);
-      pointer-events: none;
-    }
-
-    .synagogue-text {
-      max-width: 500px;
-      text-align: left;
-      font-family: 'Inter', sans-serif;
-    }
-
-    .synagogue-header {
-      font-size: 36px;
-      font-weight: 500;
-      margin-bottom: 10.4px;
-      line-height: 1.2;
-    }
-
-    .synagogue-header .lora-highlight {
-      font-family: 'Lora', serif;
-      color: #db2777;
-    }
-
-    .synagogue-line {
-      font-size: 22px;
-      font-weight: 400;
-      margin-bottom: 10px;
-    }
-
-    .cta-button {
-      margin-top: 20px;
-      display: inline-block;
-      background-color: #ff82c2;
-      color: white;
-      font-weight: 500;
-      padding: 12px 24px;
-      border-radius: 8px;
-      text-decoration: none;
-      font-size: 16px;
-      cursor: pointer;
-    }
-
-    @keyframes float {
-      0% { transform: translateY(0); }
-      50% { transform: translateY(-20px); }
-      100% { transform: translateY(0); }
-    }
-
-    @media (max-width: 768px) {
-      .synagogue-text {
-        text-align: center;
-      }
-    }
-  </style>
-
-  <div class="synagogue-section">
-    <!-- Image First on Desktop -->
-    <div class="synagogue-card">
-      <img src="wallet.svg" alt="Yahrzeits Icon" />
-    </div>
-
-    <!-- Text Content -->
-    <div class="synagogue-text">
-      <p class="synagogue-line">What makes us different.</p>
-      <p class="synagogue-header">
-        We are a <span class="lora-highlight">low touch solution.</span> Meaning, instead of you spending hours in a software, we do that for you. 
-      </p>
-      <p class="synagogue-line">We meet with our clients once a month for 1 hour to share knowledge, statistics and do website updates for you. So you can spend more time growing the community with help from research too.</p>
-      <a href="mailto:alexandra@yahrziet.com"
-         class="cta-button px-8 py-3 text-lg rounded-full transition hover:opacity-90">
-        Email us
-      </a>
-    </div>
-  </div>
-</section>
-<!-- ✨ Community Experience Section End -->
-
-  
-<!-- Optional: Load Inter font -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;700&display=swap" rel="stylesheet">
-
-  <!-- Product cards remain unchanged -->
-  <section id="products" class="py-20 bg-white overflow-hidden">
-  <div class="max-w-7xl mx-auto px-6">
-    <div class="flex space-x-6 animate-slide overflow-x-hidden w-max">
-      <!-- Product Cards (loopable set, repeated twice) -->
-      <div class="flex space-x-6">
-        <!-- CARD GROUP START -->
-        <div class="flex-none w-72 h-[36rem] p-8 border rounded-2xl shadow-2xl bg-white flex flex-col">
-          <img src="doc.svg" alt="Doc Icon" class="mb-6 w-24 h-24 mx-auto" />
-          <h3 class="text-xl font-semibold mb-2 text-center">Custom Yahrzeit Letters</h3>
-          <p class="text-gray-600 text-base text-center">Send personalized memorial letters honoring loved ones annually, with reminders for Yahrzeit dates and when to light the Yahrzeit candle.</p>
-        </div>
-        <div class="flex-none w-72 h-[36rem] p-8 border rounded-2xl shadow-2xl bg-white flex flex-col">
-          <img src="calendar.svg" alt="Calendar Icon" class="mb-6 w-24 h-24 mx-auto" />
-          <h3 class="text-xl font-semibold mb-2 text-center">Website Events Calendar</h3>
-          <p class="text-gray-600 text-base text-center">A beautiful, no-setup online synagogue calendar for your members—keeping them informed about community events with ease.</p>
-        </div>
-        <div class="flex-none w-72 h-[36rem] p-8 border rounded-2xl shadow-2xl bg-white flex flex-col">
-          <img src="bill.svg" alt="Bill Icon" class="mb-6 w-24 h-24 mx-auto" />
-          <h3 class="text-xl font-semibold mb-2 text-center">Payments</h3>
-          <p class="text-gray-600 text-base text-center">Connecting Registrations to Payments, making it easy.</p>
-        </div>
-        <div class="flex-none w-72 h-[36rem] p-8 border rounded-2xl shadow-2xl bg-white flex flex-col">
-          <img src="coffee-cup-2.svg" alt="Coffee Cup Icon" class="mb-6 w-24 h-24 mx-auto" />
-          <h3 class="text-xl font-semibold mb-2 text-center">Registrations</h3>
-          <p class="text-gray-600 text-base text-center">A live list that accounts for cancellations and security clearance.</p>
-        </div>
-        <div class="flex-none w-72 h-[36rem] p-8 border rounded-2xl shadow-2xl bg-white flex flex-col">
-          <img src="checklist.svg" alt="Checklist Icon" class="mb-6 w-24 h-24 mx-auto" />
-          <h3 class="text-xl font-semibold mb-2 text-center">Room Booking Software</h3>
-          <p class="text-gray-600 text-base text-center">Reserve rooms for services, classes, meetings, and lifecycle events with ease.</p>
-        </div>
-        <!-- CARD GROUP END -->
-
-        <!-- Duplicate cards for seamless looping -->
-        <!-- COPY AND PASTE THE SAME SET AGAIN -->
-        <div class="flex-none w-72 h-[36rem] p-8 border rounded-2xl shadow-2xl bg-white flex flex-col">
-          <img src="doc.svg" alt="Doc Icon" class="mb-6 w-24 h-24 mx-auto" />
-          <h3 class="text-xl font-semibold mb-2 text-center">Custom Yahrzeit Letters</h3>
-          <p class="text-gray-600 text-base text-center">Automated, beautifully personalized memorial letters honoring loved ones annually.</p>
-        </div>
-        <div class="flex-none w-72 h-[36rem] p-8 border rounded-2xl shadow-2xl bg-white flex flex-col">
-          <img src="calendar.svg" alt="Calendar Icon" class="mb-6 w-24 h-24 mx-auto" />
-          <h3 class="text-xl font-semibold mb-2 text-center">Bnei Mitzvah Scheduler</h3>
-          <p class="text-gray-600 text-base text-center">Simplify scheduling, family communication, and preparation tracking.</p>
-        </div>
-        <div class="flex-none w-72 h-[36rem] p-8 border rounded-2xl shadow-2xl bg-white flex flex-col">
-          <img src="bill.svg" alt="Bill Icon" class="mb-6 w-24 h-24 mx-auto" />
-          <h3 class="text-xl font-semibold mb-2 text-center">Membership Portal & Payments</h3>
-          <p class="text-gray-600 text-base text-center">Self-service tools for dues, donations, account updates, and more.</p>
-        </div>
-        <div class="flex-none w-72 h-[36rem] p-8 border rounded-2xl shadow-2xl bg-white flex flex-col">
-          <img src="dashboard-4.svg" alt="Dashboard Icon" class="mb-6 w-24 h-24 mx-auto" />
-          <h3 class="text-xl font-semibold mb-2 text-center">Event Tickets & Payments</h3>
-          <p class="text-gray-600 text-base text-center">Host paid or free events with built-in ticketing and RSVP functionality.</p>
-        </div>
-        <div class="flex-none w-72 h-[36rem] p-8 border rounded-2xl shadow-2xl bg-white flex flex-col">
-          <img src="coffee-cup-2.svg" alt="Coffee Cup Icon" class="mb-6 w-24 h-24 mx-auto" />
-          <h3 class="text-xl font-semibold mb-2 text-center">Room Booking Software</h3>
-          <p class="text-gray-600 text-base text-center">Reserve rooms for services, classes, meetings, and lifecycle events with ease.</p>
-        </div>
-        <div class="flex-none w-72 h-[36rem] p-8 border rounded-2xl shadow-2xl bg-white flex flex-col">
-          <img src="checklist.svg" alt="Checklist Icon" class="mb-6 w-24 h-24 mx-auto" />
-          <h3 class="text-xl font-semibold mb-2 text-center">Membership Applications Tracker</h3>
-          <p class="text-gray-600 text-base text-center">Track interest, onboarding, and progress for prospective members.</p>
-        </div>
-        <div class="flex-none w-72 h-[36rem] p-8 border rounded-2xl shadow-2xl bg-white flex flex-col">
-          <img src="setting-3.svg" alt="Settings Icon" class="mb-6 w-24 h-24 mx-auto" />
-          <h3 class="text-xl font-semibold mb-2 text-center">Conversion Tracker</h3>
-          <p class="text-gray-600 text-base text-center">Support conversion journeys with smart tools for tracking, progress and payments.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ✨ Community Experience Section Start -->
-<section class="py-24 px-6 bg-white text-gray-900">
-  <style>
-    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:wght@400;600&display=swap');
-
-    .synagogue-section {
-      display: flex;
-      flex-direction: column-reverse;
-      gap: 80px;
-      align-items: center;
-      justify-content: center;
-    }
-
-    @media (min-width: 1024px) {
-      .synagogue-section {
-        flex-direction: row;
-        gap: 120px;
-      }
-    }
-
-    .synagogue-card {
-      width: 280px;
-      height: 400px;
-      border-radius: 20px;
-      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
-      background-color: #fff;
-      position: relative;
-      animation: float 10s ease-in-out infinite;
-      overflow: hidden;
-    }
-
-    .synagogue-card img {
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      width: 240px;
-      height: auto;
-      transform: translate(-50%, -50%);
-      pointer-events: none;
-    }
-
-    .synagogue-text {
-      max-width: 500px;
-      text-align: left;
-      font-family: 'Inter', sans-serif;
-    }
-
-    .synagogue-header {
-      font-size: 36px;
-      font-weight: 500;
-      margin-bottom: 10.4px;
-      line-height: 1.2;
-    }
-
-    .synagogue-header .lora-highlight {
-      font-family: 'Lora', serif;
-      color: #db2777;
-    }
-
-    .synagogue-line {
-      font-size: 22px;
-      font-weight: 400;
-      margin-bottom: 10px;
-    }
-
-    .cta-button {
-      margin-top: 20px;
-      display: inline-block;
-      background-color: #ff82c2;
-      color: white;
-      font-weight: 500;
-      padding: 12px 24px;
-      border-radius: 8px;
-      text-decoration: none;
-      font-size: 16px;
-      cursor: pointer;
-    }
-
-    @keyframes float {
-      0% { transform: translateY(0); }
-      50% { transform: translateY(-20px); }
-      100% { transform: translateY(0); }
-    }
-
-    @media (max-width: 768px) {
-      .synagogue-text {
-        text-align: center;
-      }
-    }
-
-    /* MODAL STYLES */
-    .modal-overlay {
-      display: none;
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100vw;
-      height: 100vh;
-      background-color: rgba(0, 0, 0, 0.6);
-      justify-content: center;
-      align-items: center;
-      z-index: 1000;
-    }
-
-    .modal-content {
-      background: #fff;
-      border-radius: 12px;
-      max-width: 800px;
-      width: 90%;
-      max-height: 90%;
-      overflow: auto;
-      padding: 20px;
-      position: relative;
-    }
-
-    .modal-close {
-      position: absolute;
-      top: 10px;
-      right: 16px;
-      font-size: 28px;
-      font-weight: bold;
-      color: #444;
-      cursor: pointer;
-    }
-
-    .modal-close:hover {
-      color: #000;
-    }
-  </style>
-
-  <div class="synagogue-section">
-    <!-- Text Content -->
-    <div class="synagogue-text">
-      <p class="synagogue-line">Download our PDF product catalog.</p>
-      <p class="synagogue-header">
-        An investment that keeps <span class="lora-highlight">Generations</span> engaged.
-      </p>
-      <a href="javascript:void(0);" id="openModal" class="cta-button">Download PDF</a>
-    </div>
-
-    <!-- Floating Card -->
-    <div class="synagogue-card">
-      <img src="shield-2.svg" alt="Shield Icon" />
-    </div>
-  </div>
-
-  <!-- Modal Structure -->
-  <div class="modal-overlay" id="pdfModal">
-    <div class="modal-content">
-      <span class="modal-close" id="closeModal">&times;</span>
-      <div style="width:100%; height:500px;"
-           data-fillout-id="5pkYAEXNDxus"
-           data-fillout-embed-type="standard"
-           data-fillout-inherit-parameters
-           data-fillout-dynamic-resize>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Fillout Embed Script -->
-<script src="https://server.fillout.com/embed/v1/"></script>
-
-<!-- Modal JS Logic -->
-<script>
-  const openBtn = document.getElementById('openModal');
-  const closeBtn = document.getElementById('closeModal');
-  const modal = document.getElementById('pdfModal');
-
-  openBtn.addEventListener('click', function () {
-    modal.style.display = 'flex';
-  });
-
-  closeBtn.addEventListener('click', function () {
-    modal.style.display = 'none';
-  });
-
-  window.addEventListener('click', function (e) {
-    if (e.target === modal) {
-      modal.style.display = 'none';
-    }
-  });
-</script>
-<!-- ✨ Community Experience Section End -->
-
-  <!-- ✨ Final Call-to-Action Section -->
-<style>
-  @keyframes gradientShift {
-    0% { background-position: 0% 50%; }
-    50% { background-position: 100% 50%; }
-    100% { background-position: 0% 50%; }
-  }
-
-  .animate-gradient {
-    background-size: 200% 200%;
-    animation: gradientShift 15s ease infinite;
-  }
-
-  body {
-    font-family: 'Inter', sans-serif;
-  }
-
-  .hero-title {
-    font-family: 'Lora', serif;
-    font-weight: 700;
-    font-size: 70px;
-    line-height: 1.1;
-    margin-bottom: 1rem;
-  }
-
-  .hero-subtext {
-    font-family: 'Inter', sans-serif;
-    font-size: 18px;
-    line-height: 1.4;
-    margin-bottom: 2rem;
-  }
-
-  .cta-button {
-    background-color: #ff82c2;
-    color: white;
-  }
-
-  .section-header {
-    font-family: 'Lora', serif;
-    font-weight: 700;
-  }
-
-  .section-subtext {
-    font-family: 'Inter', sans-serif;
-  }
-</style>
-
-<section class="bg-white py-20 px-6">
-  <div class="max-w-3xl mx-auto text-center">
-    <h2 class="hero-title">Try It Free for 3 Months</h2>
-    <p class="hero-subtext text-gray-700">
-      Get the first 3 months free — no commitment.<br />
-      Try all three products with zero risk. Cancel anytime — no credit card required to start.
-    </p>
-    <a 
-      href="https://calendly.com/alexandrapgrisanti/demo" 
-      class="cta-button px-8 py-3 text-lg rounded-full transition hover:opacity-90"
-      target="_blank" 
-      rel="noopener noreferrer"
-    >
-      Explore Free
-    </a>
-  </div>
-</section>
-
-    <!-- ✨ Footer Start -->
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Yahrziet — Tools Built for Synagogues</title>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
-  <style>
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      font-family: 'Inter', sans-serif;
-      background-color: white;
-      color: #111;
-    }
-
-    .footer-wrapper {
-      margin: 0;
-      padding: 0;
-    }
-
-    .footer {
-      background-image: url('Footerbackground.png');
-      background-size: cover;
-      background-position: center;
-      background-repeat: no-repeat;
-      color: white;
-      padding: 40px 20px;
-      width: 100vw;
-      position: relative;
-      left: 50%;
-      right: 50%;
-      margin-left: -50vw;
-      margin-right: -50vw;
-    }
-
-    .footer-container {
-      max-width: 1200px;
-      margin: auto;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: flex-start;
-    }
-
-    .footer-column {
-      flex: 1 1 220px;
-      margin: 10px;
-    }
-
-    .footer a {
-      color: white;
-      text-decoration: none;
-      font-weight: 500;
-      transition: color 0.3s ease;
-    }
-
-    .footer a:hover {
-      color: black;
-    }
-
-    .logo-link {
-      display: inline-block;
-      text-decoration: none;
-    }
-
-    .logo-text {
-      font-size: 28px;
-      font-weight: 800;
-      margin-bottom: 0;
-    }
-
-    .tagline {
-      font-size: 16px;
-      font-weight: 400;
-      font-style: italic;
-      margin-bottom: 20px;
-    }
-
-    .footer-links,
-    .footer-contact {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-
-    .footer-bottom {
-      text-align: center;
-      margin-top: 30px;
-      font-size: 14px;
-      color: white;
-    }
-
-    @media (max-width: 768px) {
-      .footer-container {
-        flex-direction: column;
-        align-items: flex-start;
-        text-align: left;
-      }
-
-      .logo-text {
-        font-size: 42px; /* 50% bigger */
-      }
-
-      .tagline {
-        margin-bottom: 20px;
-      }
-
-      .footer-column {
-        width: 100%;
-        margin-bottom: 20px;
-      }
-    }
-  </style>
+  <title>Yahrzeit Calculator — Free Hebrew Date &amp; Yahrzeit Dates</title>
+  <meta name="description" content="Free Yahrzeit calculator: find the Hebrew date of passing, the next 10 Yahrzeit dates, candle-lighting times for your city, and the Mourner's Kaddish." />
+  <link rel="canonical" href="https://alundsvagen.github.io/Yahrietz/" />
+  <meta property="og:title" content="Yahrzeit Calculator — Free Hebrew Date &amp; Yahrzeit Dates" />
+  <meta property="og:description" content="Free Yahrzeit calculator: find the Hebrew date of passing, the next 10 Yahrzeit dates, candle-lighting times for your city, and the Mourner's Kaddish." />
+  <meta property="og:url" content="https://alundsvagen.github.io/Yahrietz/" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="favicon.ico" type="image/x-icon" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DVKPRQEPXZ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DVKPRQEPXZ');
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","name":"Yahrzeit Calculator","url":"https://alundsvagen.github.io/Yahrietz/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Find the Hebrew date of passing, upcoming Yahrzeit dates and candle-lighting times."}
+  </script>
 </head>
 <body id="top">
+  <header class="site-header">
+    <a href="index.html" class="logo">Yahrzeit</a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav" id="nav">
+      <a href="limmud-2027.html">Limmud 2027</a>
+      <a href="index.html" aria-current="page">Yahrzeit Calculator</a>
+      <a href="hebrew-calendar.html">Hebrew Calendar</a>
+      <a href="about.html">About Me</a>
+    </nav>
+  </header>
+  <div class="menu-overlay" id="menu-overlay"></div>
 
-  <div class="footer-wrapper">
-    <footer class="footer">
-      <div class="footer-container">
-        <div class="footer-column">
-          <a href="#top" class="logo-link">
-            <div class="logo-text">Yahrziet</div>
-            <div class="tagline">Tools Built for Synagogues</div>
-          </a>
-        </div>
+  <main>
 
-        <div class="footer-column footer-links">
-          <a href="https://www.yahrziet.com/wpc.pdf" target="_blank" rel="noopener">Product Catalog</a>
-          <a href="https://www.yahrziet.com/EventShalom.pdf" target="_blank" rel="noopener">EventShalom</a>
-          <a href="https://www.yahrziet.com/SimchaSpace.pdf" target="_blank" rel="noopener">SimchaSpace</a>
-          <a href="https://www.yahrziet.com/Yahrziets.pdf" target="_blank" rel="noopener">Yahrzeit Reminders</a>
-          <a href="https://www.yahrziet.com/Pricing%2020252026.pdf" target="_blank" rel="noopener">Pricing</a>
-          <a href="https://www.yahrziet.com/Mission%20Statement.pdf" target="_blank" rel="noopener">Mission Statement</a>
-        </div>
+    <section class="hero">
+      <h1>Yahrzeit Calculator</h1>
+      <p>Enter the date of passing to find the Hebrew date, every upcoming Yahrzeit, and when to light the Yahrzeit candle where you live. Free, private, and nothing to sign up for.</p>
+      <a class="btn" href="#calculator">Calculate a Yahrzeit</a>
+    </section>
 
-        <div class="footer-column footer-contact">
-          <span>alexandra@yahrziet.com</span>
-          <a href="https://forms.fillout.com/t/2urxCrfmqfus" target="_blank" rel="noopener">Book Demo</a>
-          <a href="https://www.yahrziet.com/yahrzeits-calculator.html" target="_blank" rel="noopener">Free Yahrzeits Calculator</a>
-        </div>
+    <section class="wrap" id="calculator">
+      <div class="grid-2">
+        <form class="card" autocomplete="off">
+          <h2>Date of passing</h2>
+          <label for="name">Name <span class="sub">optional, for your calendar</span></label>
+          <input type="text" id="name" placeholder="e.g. Sarah bat Avraham" />
+          <label for="death-date">Date <span class="sub">Gregorian</span></label>
+          <input type="date" id="death-date" min="1800-01-01" max="2100-12-31" />
+          <label class="check"><input type="checkbox" id="after-sunset" /> <span>The passing was <strong>after sunset</strong> (the Hebrew day starts at nightfall)</span></label>
+
+          <div id="results" hidden>
+            <label>Hebrew date of passing</label>
+            <div id="hebrew-date" class="output"></div>
+            <label>In English</label>
+            <div id="hebrew-english" class="output"></div>
+            <label>Next Yahrzeit</label>
+            <div id="next-yahrzeit" class="output big"></div>
+            <p id="next-eve" class="muted small"></p>
+          </div>
+        </form>
+
+        <form class="card" autocomplete="off">
+          <h2>Yahrzeit candle</h2>
+          <p class="muted small" style="margin-top:0">Find sunset and candle-lighting time for the evening the Yahrzeit begins.</p>
+          <label for="city">City</label>
+          <div class="row">
+            <input type="text" id="city" placeholder="e.g. Stockholm, New York, Jerusalem" />
+          </div>
+          <div style="display:flex; gap:10px; margin-top:12px; flex-wrap:wrap">
+            <button type="button" class="btn btn-small" id="city-btn">Find times</button>
+            <button type="button" class="btn btn-small btn-ghost" id="geo-btn">Use my location</button>
+          </div>
+          <p id="city-status" class="muted small"></p>
+          <div id="candle-out" hidden>
+            <p class="small" style="margin:8px 0 0">For <strong id="place-name"></strong> on <strong id="candle-date"></strong></p>
+            <label>Sunset <span class="sub">local time</span></label>
+            <div id="sunset-time" class="output big"></div>
+            <label>Candle lighting <span class="sub">18 min before sunset</span></label>
+            <div id="candle-time" class="output big"></div>
+            <div id="candle-note" class="note"></div>
+          </div>
+        </form>
       </div>
 
-      <div class="footer-bottom">
-        &copy; 2025 Yahrziet. All rights reserved.
+      <div class="card" style="margin-top:24px">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap">
+          <h2 style="margin:0">Yahrzeit calendar <span class="accent">next 10 years</span></h2>
+          <button type="button" class="btn btn-small btn-dark" id="ics-btn">Add to my calendar (.ics)</button>
+        </div>
+        <p class="muted small">Enter a date of passing above to fill in this table. The first row is the next Yahrzeit.</p>
+        <table>
+          <thead><tr><th>Hebrew year</th><th>Begins at sundown</th><th>Yahrzeit day</th></tr></thead>
+          <tbody id="years-body"></tbody>
+        </table>
       </div>
-    </footer>
-  </div>
+    </section>
+
+    <section class="wrap">
+      <div class="prayer">
+        <div class="prayer-text">
+          <p style="font-size:22px; margin:0 0 12px">Mourner&rsquo;s Kaddish</p>
+          <p class="prayer-he" lang="he">
+          אבל: יִתְגַּדַּל וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. [קהל: אמן]<br>
+          בְּעָלְמָא דִּי בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכון וּבְיומֵיכון וּבְחַיֵּי דְכָל בֵּית יִשרָאֵל בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן: [קהל: אמן]<br>
+          קהל ואבל: יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא:<br>
+          אבל: יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרומַם וְיִתְנַשּא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא. בְּרִיךְ הוּא. [קהל: בריך הוא:]<br>
+          לְעֵלָּא מִן כָּל בִּרְכָתָא בעשי”ת: לְעֵלָּא לְעֵלָּא מִכָּל וְשִׁירָתָא תֻּשְׁבְּחָתָא וְנֶחֱמָתָא דַּאֲמִירָן בְּעָלְמָא. וְאִמְרוּ אָמֵן: [קהל: אמן]<br>
+          יְהֵא שְׁלָמָא רַבָּא מִן שְׁמַיָּא וְחַיִּים עָלֵינוּ וְעַל כָּל יִשרָאֵל. וְאִמְרוּ אָמֵן: [קהל:אמן]<br>
+          עושה שָׁלום בעשי”ת: הַשָּׁלום בִּמְרומָיו הוּא יַעֲשה שָׁלום עָלֵינוּ וְעַל כָּל יִשרָאֵל וְאִמְרוּ אָמֵן: [קהל: אמן]
+          </p>
+          <p class="muted small">Text courtesy of Sefaria.</p>
+        </div>
+        <div class="float-card"><img src="folded-hands.svg" alt="Folded hands" /></div>
+      </div>
+    </section>
+
+    <section class="wrap-narrow">
+      <h2>About the Yahrzeit</h2>
+      <h3>What is a Yahrzeit?</h3>
+      <p>Yahrzeit (Yiddish for &ldquo;a year&rsquo;s time&rdquo;) is the yearly anniversary of a loved one&rsquo;s passing. It is marked on the Hebrew calendar, so it falls on a different Gregorian date each year. Families usually light a 24-hour candle, say Kaddish, give tzedakah and, in many communities, are called up to the Torah.</p>
+      <h3>When does it begin?</h3>
+      <p>The Hebrew day begins at nightfall. A Yahrzeit therefore starts at sundown on the evening before the date shown and ends at nightfall the next day. If your loved one passed away after sunset, tick &ldquo;after sunset&rdquo; above so the calculator uses the next Hebrew day.</p>
+      <h3>What about Adar and leap years?</h3>
+      <p>In a Hebrew leap year there are two months of Adar, and a few months can have 29 or 30 days. The calculator follows Hebcal&rsquo;s standard rules for these cases. Customs differ, so for a passing in Adar or on the 30th of Cheshvan or Kislev, please check with your rabbi.</p>
+      <h3>Lighting the candle</h3>
+      <p>Light the Yahrzeit candle shortly before sunset on the evening the Yahrzeit begins. If that evening is Friday, light it before the Shabbat candles. If it is Saturday night, wait until Shabbat has ended.</p>
+      <div class="note">This calculator is a free tool and is not affiliated with Chabad or any other organization. Please consult your local rabbi to confirm dates and times.</div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <a href="#top"><div class="logo-text">Yahrzeit</div><div class="tagline">Tools Built for Synagogues</div></a>
+      </div>
+      <div class="footer-links">
+        <a href="limmud-2027.html">Limmud 2027</a>
+        <a href="index.html">Yahrzeit Calculator</a>
+        <a href="hebrew-calendar.html">Hebrew Calendar</a>
+        <a href="about.html">About Me</a>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:alexandra@yahrziet.com">alexandra@yahrziet.com</a>
+        <a href="https://forms.fillout.com/t/2urxCrfmqfus" target="_blank" rel="noopener">Book a meeting</a>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 Yahrzeit. Hebrew dates calculated with <a href="https://github.com/hebcal/hebcal-es6" target="_blank" rel="noopener">Hebcal</a>.</div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('menu-toggle'), nav = document.getElementById('nav'), ov = document.getElementById('menu-overlay');
+      function set(open) { nav.classList.toggle('open', open); ov.classList.toggle('open', open); btn.setAttribute('aria-expanded', open); }
+      btn.addEventListener('click', function () { set(!nav.classList.contains('open')); });
+      ov.addEventListener('click', function () { set(false); });
+    })();
+  </script>
+  <script type="module" src="calculator.js"></script>
+</body>
+</html>

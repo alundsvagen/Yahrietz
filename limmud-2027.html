@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Limmud 2027 — Yahrzeit</title>
+  <meta name="description" content="Find me at Limmud 2027: session details, plus free Jewish calendar and Yahrzeit tools." />
+  <link rel="canonical" href="https://alundsvagen.github.io/Yahrietz/limmud-2027.html" />
+  <meta property="og:title" content="Limmud 2027 — Yahrzeit" />
+  <meta property="og:description" content="Find me at Limmud 2027: session details, plus free Jewish calendar and Yahrzeit tools." />
+  <meta property="og:url" content="https://alundsvagen.github.io/Yahrietz/limmud-2027.html" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="favicon.ico" type="image/x-icon" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DVKPRQEPXZ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DVKPRQEPXZ');
+  </script>
+</head>
+<body id="top">
+  <header class="site-header">
+    <a href="index.html" class="logo">Yahrzeit</a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav" id="nav">
+      <a href="limmud-2027.html" aria-current="page">Limmud 2027</a>
+      <a href="index.html">Yahrzeit Calculator</a>
+      <a href="hebrew-calendar.html">Hebrew Calendar</a>
+      <a href="about.html">About Me</a>
+    </nav>
+  </header>
+  <div class="menu-overlay" id="menu-overlay"></div>
+
+  <main>
+
+    <section class="hero">
+      <h1>Limmud 2027</h1>
+      <p>Wherever you are on your Jewish journey, Limmud is a place to learn, teach and meet. Here&rsquo;s where you can find me in 2027.</p>
+      <a class="btn" href="mailto:alexandra@yahrziet.com?subject=Limmud%202027">Say hello</a>
+    </section>
+
+    <section class="wrap-narrow">
+      <div class="card">
+        <h2>My session <span class="accent">details coming soon</span></h2>
+        <p class="muted">Title, date, time and room will be posted here as soon as the programme is published.</p>
+        <table>
+          <tbody>
+            <tr><th style="width:30%">Session</th><td>To be announced</td></tr>
+            <tr><th>When</th><td>To be announced</td></tr>
+            <tr><th>Where</th><td>To be announced</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 style="margin-top:48px">What is Limmud?</h2>
+      <p>Limmud (Hebrew for &ldquo;learning&rdquo;) is a volunteer-run festival of Jewish learning. It began in the UK and is now held by local communities around the world. Anyone can attend, anyone can teach, and sessions range from text study and history to music, food and community life.</p>
+
+      <h2 style="margin-top:48px">Free tools to take home</h2>
+      <div class="grid-2" style="margin-top:16px">
+        <a class="card" href="index.html" style="text-decoration:none">
+          <h3>Yahrzeit Calculator</h3>
+          <p class="muted" style="margin:0">Hebrew date of passing, the next ten Yahrzeits and candle-lighting times.</p>
+        </a>
+        <a class="card" href="hebrew-calendar.html" style="text-decoration:none">
+          <h3>Hebrew Calendar</h3>
+          <p class="muted" style="margin:0">Month view with Hebrew dates, holidays and the weekly parsha.</p>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <a href="#top"><div class="logo-text">Yahrzeit</div><div class="tagline">Tools Built for Synagogues</div></a>
+      </div>
+      <div class="footer-links">
+        <a href="limmud-2027.html">Limmud 2027</a>
+        <a href="index.html">Yahrzeit Calculator</a>
+        <a href="hebrew-calendar.html">Hebrew Calendar</a>
+        <a href="about.html">About Me</a>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:alexandra@yahrziet.com">alexandra@yahrziet.com</a>
+        <a href="https://forms.fillout.com/t/2urxCrfmqfus" target="_blank" rel="noopener">Book a meeting</a>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 Yahrzeit. Hebrew dates calculated with <a href="https://github.com/hebcal/hebcal-es6" target="_blank" rel="noopener">Hebcal</a>.</div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('menu-toggle'), nav = document.getElementById('nav'), ov = document.getElementById('menu-overlay');
+      function set(open) { nav.classList.toggle('open', open); ov.classList.toggle('open', open); btn.setAttribute('aria-expanded', open); }
+      btn.addEventListener('click', function () { set(!nav.classList.contains('open')); });
+      ov.addEventListener('click', function () { set(false); });
+    })();
+  </script>
+</body>
+</html>
