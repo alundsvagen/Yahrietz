@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About Me — Yahrzeit</title>
+  <meta name="description" content="Hi, I'm Alexandra. I build calm, simple tools for synagogues, with love from the Stockholm Jewish Community." />
+  <link rel="canonical" href="https://alundsvagen.github.io/Yahrietz/about.html" />
+  <meta property="og:title" content="About Me — Yahrzeit" />
+  <meta property="og:description" content="Hi, I'm Alexandra. I build calm, simple tools for synagogues, with love from the Stockholm Jewish Community." />
+  <meta property="og:url" content="https://alundsvagen.github.io/Yahrietz/about.html" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="favicon.ico" type="image/x-icon" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DVKPRQEPXZ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DVKPRQEPXZ');
+  </script>
+</head>
+<body id="top">
+  <header class="site-header">
+    <a href="index.html" class="logo">Yahrzeit</a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav" id="nav">
+      <a href="limmud-2027.html">Limmud 2027</a>
+      <a href="index.html">Yahrzeit Calculator</a>
+      <a href="hebrew-calendar.html">Hebrew Calendar</a>
+      <a href="about.html" aria-current="page">About Me</a>
+    </nav>
+  </header>
+  <div class="menu-overlay" id="menu-overlay"></div>
+
+  <main>
+
+    <section class="hero">
+      <h1>About Me</h1>
+      <p>Admin that works like a mensch.</p>
+    </section>
+
+    <section class="wrap">
+      <div class="prayer" style="flex-direction:row-reverse; flex-wrap:wrap">
+        <div class="float-card"><img src="thank-you.svg" alt="Thank you" /></div>
+        <div class="prayer-text">
+          <h2>Hi, I&rsquo;m <span class="accent">Alexandra</span></h2>
+          <p>I build simple, calm tools for synagogues and the people who run them, with love from the Stockholm Jewish Community.</p>
+          <p>The people who hold Jewish communities together deserve tools that hold them up in return. My work is about removing the chaos, not the human: registrations, scheduling, Yahrzeit reminders and the everyday admin that keeps a community going.</p>
+          <p>I made the free <a href="index.html">Yahrzeit Calculator</a> and <a href="hebrew-calendar.html">Hebrew Calendar</a> on this site for anyone who needs them. If your synagogue has a lot of Yahrzeit reminders to send, or you just want to talk shop, I&rsquo;d love to hear from you. You&rsquo;ll always get a real person, not an automated reply.</p>
+          <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:24px">
+            <a class="btn" href="https://forms.fillout.com/t/2urxCrfmqfus" target="_blank" rel="noopener">Book a meeting</a>
+            <a class="btn btn-dark" href="mailto:alexandra@yahrziet.com">Email me</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <a href="#top"><div class="logo-text">Yahrzeit</div><div class="tagline">Tools Built for Synagogues</div></a>
+      </div>
+      <div class="footer-links">
+        <a href="limmud-2027.html">Limmud 2027</a>
+        <a href="index.html">Yahrzeit Calculator</a>
+        <a href="hebrew-calendar.html">Hebrew Calendar</a>
+        <a href="about.html">About Me</a>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:alexandra@yahrziet.com">alexandra@yahrziet.com</a>
+        <a href="https://forms.fillout.com/t/2urxCrfmqfus" target="_blank" rel="noopener">Book a meeting</a>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 Yahrzeit. Hebrew dates calculated with <a href="https://github.com/hebcal/hebcal-es6" target="_blank" rel="noopener">Hebcal</a>.</div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('menu-toggle'), nav = document.getElementById('nav'), ov = document.getElementById('menu-overlay');
+      function set(open) { nav.classList.toggle('open', open); ov.classList.toggle('open', open); btn.setAttribute('aria-expanded', open); }
+      btn.addEventListener('click', function () { set(!nav.classList.contains('open')); });
+      ov.addEventListener('click', function () { set(false); });
+    })();
+  </script>
+</body>
+</html>

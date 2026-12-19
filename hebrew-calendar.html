@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hebrew Calendar — Jewish Holidays, Hebrew Dates &amp; Parsha</title>
+  <meta name="description" content="Today's Hebrew date, a month-by-month Hebrew calendar with Jewish holidays and the weekly Torah portion, and a Gregorian to Hebrew date converter." />
+  <link rel="canonical" href="https://alundsvagen.github.io/Yahrietz/hebrew-calendar.html" />
+  <meta property="og:title" content="Hebrew Calendar — Jewish Holidays, Hebrew Dates &amp; Parsha" />
+  <meta property="og:description" content="Today's Hebrew date, a month-by-month Hebrew calendar with Jewish holidays and the weekly Torah portion, and a Gregorian to Hebrew date converter." />
+  <meta property="og:url" content="https://alundsvagen.github.io/Yahrietz/hebrew-calendar.html" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="favicon.ico" type="image/x-icon" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DVKPRQEPXZ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DVKPRQEPXZ');
+  </script>
+</head>
+<body id="top">
+  <header class="site-header">
+    <a href="index.html" class="logo">Yahrzeit</a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav" id="nav">
+      <a href="limmud-2027.html">Limmud 2027</a>
+      <a href="index.html">Yahrzeit Calculator</a>
+      <a href="hebrew-calendar.html" aria-current="page">Hebrew Calendar</a>
+      <a href="about.html">About Me</a>
+    </nav>
+  </header>
+  <div class="menu-overlay" id="menu-overlay"></div>
+
+  <main>
+
+    <section class="hero">
+      <h1>Hebrew Calendar</h1>
+      <p>Today&rsquo;s Hebrew date, Jewish holidays and the weekly Torah portion, month by month.</p>
+      <p class="prayer-he" style="text-align:center; margin:0 auto 4px" id="today-he" lang="he"></p>
+      <p class="muted" id="today-en" style="margin:0 auto"></p>
+    </section>
+
+    <section class="wrap">
+      <div class="cal-head">
+        <button class="btn btn-small btn-ghost" id="prev" aria-label="Previous month">&larr; Prev</button>
+        <div class="cal-title" id="cal-title"></div>
+        <button class="btn btn-small btn-ghost" id="next" aria-label="Next month">Next &rarr;</button>
+      </div>
+      <div style="display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; margin-bottom:14px">
+        <button class="btn btn-small btn-dark" id="today-btn">Today</button>
+        <label class="toggle" style="margin:0"><input type="checkbox" id="il" /> Israel holiday schedule</label>
+      </div>
+      <div class="cal" id="cal"></div>
+    </section>
+
+    <section class="wrap">
+      <div class="grid-2">
+        <div class="card">
+          <h2>Upcoming holidays</h2>
+          <table><tbody id="upcoming"></tbody></table>
+        </div>
+        <form class="card" autocomplete="off">
+          <h2>Date converter</h2>
+          <label for="convert-date">Gregorian date</label>
+          <input type="date" id="convert-date" />
+          <label class="check"><input type="checkbox" id="convert-sunset" /> <span>After sunset</span></label>
+          <label>Hebrew date</label>
+          <div class="output" id="convert-out"></div>
+          <p class="small muted">Looking for a loved one&rsquo;s anniversary? Use the <a href="index.html">Yahrzeit Calculator</a>.</p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <a href="#top"><div class="logo-text">Yahrzeit</div><div class="tagline">Tools Built for Synagogues</div></a>
+      </div>
+      <div class="footer-links">
+        <a href="limmud-2027.html">Limmud 2027</a>
+        <a href="index.html">Yahrzeit Calculator</a>
+        <a href="hebrew-calendar.html">Hebrew Calendar</a>
+        <a href="about.html">About Me</a>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:alexandra@yahrziet.com">alexandra@yahrziet.com</a>
+        <a href="https://forms.fillout.com/t/2urxCrfmqfus" target="_blank" rel="noopener">Book a meeting</a>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 Yahrzeit. Hebrew dates calculated with <a href="https://github.com/hebcal/hebcal-es6" target="_blank" rel="noopener">Hebcal</a>.</div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('menu-toggle'), nav = document.getElementById('nav'), ov = document.getElementById('menu-overlay');
+      function set(open) { nav.classList.toggle('open', open); ov.classList.toggle('open', open); btn.setAttribute('aria-expanded', open); }
+      btn.addEventListener('click', function () { set(!nav.classList.contains('open')); });
+      ov.addEventListener('click', function () { set(false); });
+    })();
+  </script>
+  <script type="module" src="calendar.js"></script>
+</body>
+</html>
