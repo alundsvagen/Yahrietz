@@ -165,3 +165,11 @@ tr.next td { background: #fdf2f8; font-weight: 600; }
 .footer .tagline { font-style: italic; }
 .footer-links { display: flex; flex-direction: column; gap: 12px; }
 .footer-bottom { text-align: center; margin-top: 30px; font-size: 14px; }
+
+/* Prompts */
+.prompt-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 6px; }
+.prompt-head h3 { margin: 0; }
+.prompt-text {
+  white-space: pre-wrap; word-wrap: break-word; font-family: 'Inter', system-ui, sans-serif; font-size: 14px; line-height: 1.55;
+  background: var(--beige); border-radius: 12px; padding: 16px 18px; margin: 0; max-height: 320px; overflow: auto;
+}
